@@ -1,0 +1,141 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Interstellar",
+      "genre": "Science Fiction",
+      "duration": 169,
+      "price": 12,
+      "ageLimit": 12,
+      "image": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Inception",
+      "genre": "Science Fiction",
+      "duration": 148,
+      "price": 10,
+      "ageLimit": 13,
+      "image": "https://image.tmdb.org/t/p/w500/edv5CZvWj09upOsy2Y6IwDhK8bt.jpg"
+    },
+    {
+      "id": "3",
+      "title": "The Dark Knight",
+      "genre": "Action",
+      "duration": 152,
+      "price": 11,
+      "ageLimit": 16,
+      "image": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Avatar",
+      "genre": "Adventure",
+      "duration": 162,
+      "price": 13,
+      "ageLimit": 12,
+      "image": "https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg"
+    },
+    {
+      "id": "5",
+      "title": "John Wick 4",
+      "genre": "Action",
+      "duration": 169,
+      "price": 14,
+      "ageLimit": 18,
+      "image": "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Coco",
+      "genre": "Animation",
+      "duration": 105,
+      "price": 8,
+      "ageLimit": 6,
+      "image": "https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "items": [
+        {
+          "id": "3",
+          "title": "The Dark Knight",
+          "genre": "Action",
+          "duration": 152,
+          "price": 11,
+          "ageLimit": 16,
+          "image": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+          "quantity": 1
+        }
+      ],
+      "totalTickets": 1,
+      "subtotal": 11,
+      "discount": 0,
+      "finalPrice": 11,
+      "createdAt": "2026-07-26T13:55:05.205Z",
+      "id": "7UhXlQxhUCE"
+    },
+    {
+      "items": [
+        {
+          "id": "2",
+          "title": "Inception",
+          "genre": "Science Fiction",
+          "duration": 148,
+          "price": 10,
+          "ageLimit": 13,
+          "image": "https://image.tmdb.org/t/p/w500/edv5CZvWj09upOsy2Y6IwDhK8bt.jpg",
+          "quantity": 1
+        }
+      ],
+      "totalTickets": 1,
+      "subtotal": 10,
+      "discount": 0,
+      "finalPrice": 10,
+      "createdAt": "2026-07-26T17:17:56.013Z",
+      "id": "xdpdxjI1vKI"
+    },
+    {
+      "items": [
+        {
+          "id": "1",
+          "title": "Interstellar",
+          "genre": "Science Fiction",
+          "duration": 169,
+          "price": 12,
+          "ageLimit": 12,
+          "image": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+          "quantity": 3
+        }
+      ],
+      "totalTickets": 3,
+      "subtotal": 36,
+      "discount": 7.2,
+      "finalPrice": 28.8,
+      "createdAt": "2026-07-26T17:23:36.590Z",
+      "id": "7tllrCAfV5g"
+    },
+    {
+      "items": [
+        {
+          "id": "6",
+          "title": "Coco",
+          "genre": "Animation",
+          "duration": 105,
+          "price": 8,
+          "ageLimit": 6,
+          "image": "https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg",
+          "quantity": 1
+        }
+      ],
+      "totalTickets": 1,
+      "subtotal": 8,
+      "discount": 0,
+      "finalPrice": 8,
+      "createdAt": "2026-07-26T17:24:09.227Z",
+      "id": "GAP_cEla74o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
